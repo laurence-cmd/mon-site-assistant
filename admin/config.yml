@@ -107,7 +107,7 @@ collections:
         widget: list
         required: false
         max: 10
-        hint: Saisissez les mots-clés séparés par des virgules, sans #. Exemple : NoCode, IA, Productivité
+        hint: Saisissez les mots-clés séparés par des virgules, sans
       - label: Statut de publication
         name: status
         widget: select
@@ -124,7 +124,8 @@ collections:
         date_format: DD/MM/YYYY
         time_format: HH:mm
         format: YYYY-MM-DDTHH:mm:ss
-        hint: Si la date est future, l'article restera invisible jusqu'à cette date (heure de Paris). Le fichier est cependant envoyé sur GitHub dès l'enregistrement.
+        hint: Si la date est future, l'article restera invisible jusqu'à cette date (heure de Paris). Le fichier est cependant envoyé sur GitHub
+          dès l'enregistrement.
       - label: Date
         name: date
         widget: datetime
@@ -158,7 +159,7 @@ collections:
     name: index_sections
     format: json
     fields:
-    - label: 'P 1 — Le bras droit opérationnel et digital des dirigeants de TPE, PME '
+    - label: Votre assistante administrative indépendante pour les TPE, PME et artisans.
       name: texte_001
       widget: text
       required: false
@@ -166,315 +167,275 @@ collections:
       name: image_002
       widget: image
       required: false
-    - label: H2 3 — Laurence BEDAULT
+    - label: Laurence BEDAULT
       name: texte_003
       widget: string
       required: false
-    - label: P 4 — Fondatrice & Bras Droit Opérationnel
+    - label: Fondatrice & Bras Droit Opérationnel
       name: texte_004
       widget: string
       required: false
-    - label: P 5 — « Un seul partenaire dédié pour fiabiliser votre gestion, sécuris
+    - label: '« Une interlocutrice dédiée pour organiser votre administratif, suivre vos '
       name: texte_005
       widget: text
       required: false
-    - label: P 6 — Présentiel Bretagne
+    - label: Présentiel Ille et Vilaine
       name: texte_006
       widget: string
       required: false
-    - label: P 7 — Rennes, La Chapelle-Chaussée, 35 & 22
+    - label: 'Rennes, La Chapelle-Chaussée, 35 '
       name: texte_007
       widget: string
       required: false
-    - label: P 8 — Distanciel Réactif
+    - label: Distanciel Réactif
       name: texte_008
       widget: string
       required: false
-    - label: P 9 — Toute la France (outils digitaux fluides & sécurisés)
+    - label: Toute la France (outils digitaux fluides & sécurisés)
       name: texte_009
       widget: string
       required: false
-    - label: H2 10 — Votre quotidien ressemble-t-il à cela ?
+    - label: Votre quotidien ressemble-t-il à cela ?
       name: texte_010
       widget: string
       required: false
-    - label: P 11 — Le temps que vous passez à brasser du papier et gérer des urgence
+    - label: Le temps que vous passez à brasser du papier et gérer des urgences est du t
       name: texte_011
       widget: text
       required: false
-    - label: H3 12 — Sous l'eau avec la paperasse ?
+    - label: Sous l'eau avec la paperasse ?
       name: texte_012
       widget: string
       required: false
-    - label: P 13 — Notes de frais éparpillées, justificatifs introuvables, boîtes ma
+    - label: Notes de frais éparpillées, justificatifs introuvables, boîtes mails saturé
       name: texte_013
       widget: text
       required: false
-    - label: H3 14 — Factures et devis en retard ?
+    - label: Factures et devis en retard ?
       name: texte_014
       widget: string
       required: false
-    - label: P 15 — Un devis envoyé trop tard est un chantier perdu. Des factures non
+    - label: Un devis envoyé trop tard est un chantier perdu. Des factures non relancées
       name: texte_015
       widget: text
       required: false
-    - label: H3 16 — Charge mentale & soirs sacrifiés ?
+    - label: Charge mentale & soirs sacrifiés ?
       name: texte_016
       widget: string
       required: false
-    - label: 'P 17 — Rentrer chez soi pour se remettre à l''ordinateur jusqu''à minuit. '
+    - label: Rentrer chez soi pour se remettre à l'ordinateur jusqu'à minuit. Le sentime
       name: texte_017
       widget: text
       required: false
-    - label: P 18 — Reprenez le contrôle sans embaucher
+    - label: Reprenez le contrôle sans embaucher
       name: texte_018
       widget: string
       required: false
-    - label: 'P 19 — Déléguez à une experte terrain immédiatement opérationnelle, dès '
+    - label: Déléguez à une experte terrain immédiatement opérationnelle, dès quelques h
       name: texte_019
       widget: string
       required: false
-    - label: BUTTON 20 — Échanger 30 min sans engagement
+    - label: Échanger 30 min sans engagement
       name: texte_020
       widget: string
       required: false
-    - label: H2 21 — Mes 3 domaines d'expertise
+    - label: Deux expertises pour alléger votre quotidien
       name: texte_021
       widget: string
       required: false
-    - label: P 22 — Un accompagnement sur-mesure et une interlocutrice unique pour st
+    - label: Une assistance administrative concrète, complétée par des automatisations a
       name: texte_022
       widget: text
       required: false
-    - label: H3 23 — 1. Automatisation No-Code & IA
+    - label: 2. Automatisation & IA
       name: texte_023
       widget: string
       required: false
-    - label: P 24 — Je connecte vos outils et j'automatise vos tâches répétitives pou
+    - label: Je connecte vos outils et j'automatise vos tâches répétitives pour vous fai
       name: texte_024
       widget: text
       required: false
-    - label: H3 25 — 2. Gestion Admin & RH
+    - label: 1. Gestion administrative
       name: texte_025
       widget: string
       required: false
-    - label: P 26 — Je sécurise et j'optimise votre gestion administrative et le suiv
+    - label: De la gestion quotidienne au suivi de vos factures, je vous aide à garder d
       name: texte_026
       widget: text
       required: false
-    - label: H3 27 — 3. Web, Digital & Communication Externalisée
-      name: texte_027
-      widget: string
-      required: false
-    - label: P 28 — Votre chargée de communication à temps partagé. Je pilote votre p
-      name: texte_028
-      widget: text
-      required: false
-    - label: H2 29 — Pourquoi combiner l'Humain avec le No-Code & l'IA ?
+    - label: Pourquoi combiner l'Humain avec le No-Code & l'IA ?
       name: texte_029
       widget: string
       required: false
-    - label: 'P 30 — La technologie seule ne résout rien si les processus ne sont pas '
+    - label: La technologie seule ne résout rien si les processus ne sont pas pensés pou
       name: texte_030
       widget: text
       required: false
-    - label: P 31 — Gagnées chaque mois
+    - label: Gagnées chaque mois
       name: texte_031
       widget: string
       required: false
-    - label: P 32 — Sur les tâches chronophages de reporting, saisie et facturation.
+    - label: Sur les tâches chronophages de reporting, saisie et facturation.
       name: texte_032
       widget: string
       required: false
-    - label: P 33 — De charge sociale fixe
+    - label: De charge sociale fixe
       name: texte_033
       widget: string
       required: false
-    - label: P 34 — Pas d'engagement CDI, pas de mutuelle obligatoire, souplesse abso
+    - label: Pas d'engagement CDI, pas de mutuelle obligatoire, souplesse absolue.
       name: texte_034
       widget: string
       required: false
-    - label: 'P 35 — « En automatisant la récupération de mes factures et en confiant '
+    - label: « En automatisant la récupération de mes factures et en confiant mes relanc
       name: texte_035
       widget: text
       required: false
-    - label: P 36 — Dirigeant d'une entreprise de second-œuvre (35)
+    - label: Dirigeant d'une entreprise de second-œuvre (35)
       name: texte_036
       widget: string
       required: false
-    - label: P 37 — Simulateur de Gain Hebdomadaire
+    - label: Simulateur de Gain Hebdomadaire
       name: texte_037
       widget: string
       required: false
-    - label: P 38 — Ajustez vos heures de paperasse pour estimer votre libération
+    - label: Ajustez vos heures de paperasse pour estimer votre libération
       name: texte_038
       widget: string
       required: false
-    - label: P 39 — Gain mensuel estimé
+    - label: Gain mensuel estimé
       name: texte_039
       widget: string
       required: false
-    - label: P 40 — 38 heures / mois
+    - label: 38 heures / mois
       name: texte_040
       widget: string
       required: false
-    - label: P 41 — Valeur temps récupéré (~50€/h)
+    - label: Valeur temps récupéré (~50€/h)
       name: texte_041
       widget: string
       required: false
-    - label: P 42 — 1 900 € / mois
+    - label: 1 900 € / mois
       name: texte_042
       widget: string
       required: false
-    - label: P 43 — Flux opérationnel type mis en place
+    - label: Flux opérationnel type mis en place
       name: texte_043
       widget: string
       required: false
-    - label: P 44 — 1. Collecte Auto
+    - label: 1. Collecte Auto
       name: texte_044
       widget: string
       required: false
-    - label: P 45 — Scan OCR & e-mails
+    - label: Scan OCR & e-mails
       name: texte_045
       widget: string
       required: false
-    - label: P 46 — 2. Traitement No-Code
+    - label: 2. Traitement No-Code
       name: texte_046
       widget: string
       required: false
-    - label: P 47 — Make & Synchronisation
+    - label: Make & Synchronisation
       name: texte_047
       widget: string
       required: false
-    - label: P 48 — 3. Contrôle Humain
+    - label: 3. Contrôle Humain
       name: texte_048
       widget: string
       required: false
-    - label: P 49 — Validation Laurence
+    - label: Validation Laurence
       name: texte_049
       widget: string
       required: false
-    - label: H2 50 — De notre premier contact à votre premier gain de temps
+    - label: De notre premier contact à votre premier gain de temps
       name: texte_050
       widget: string
       required: false
-    - label: P 51 — Une collaboration fluide, sans engagement rigide, taillée précisé
+    - label: Une collaboration fluide, sans engagement rigide, taillée précisément selon
       name: texte_051
       widget: text
       required: false
-    - label: H3 52 — Premier Échange
+    - label: Premier Échange
       name: texte_052
       widget: string
       required: false
-    - label: P 53 — Gratuit (30 min). Nous faisons le point sur votre organisation, v
+    - label: Gratuit (30 min). Nous faisons le point sur votre organisation, vos urgence
       name: texte_053
       widget: text
       required: false
-    - label: H3 54 — Diagnostic & Heures
+    - label: Diagnostic & Heures
       name: texte_054
       widget: string
       required: false
-    - label: P 55 — J'évalue le volume exact d'heures ou la récurrence hebdomadaire p
+    - label: J'évalue le volume exact d'heures ou la récurrence hebdomadaire pour débloq
       name: texte_055
       widget: text
       required: false
-    - label: H3 56 — Devis Sur-Mesure
+    - label: Devis Sur-Mesure
       name: texte_056
       widget: string
       required: false
-    - label: P 57 — Une proposition commerciale limpide. Vous savez exactement ce qui
+    - label: 'Une proposition commerciale limpide. Vous savez exactement ce qui est pris '
       name: texte_057
       widget: text
       required: false
-    - label: H3 58 — Lancement Immédiat
+    - label: Lancement Immédiat
       name: texte_058
       widget: string
       required: false
-    - label: P 59 — Transmission sécurisée des accès, mise en place des flux et démar
+    - label: Transmission sécurisée des accès, mise en place des flux et démarrage opéra
       name: texte_059
       widget: text
       required: false
-    - label: H3 60 — Sérénité Retrouvée
+    - label: Sérénité Retrouvée
       name: texte_060
       widget: string
       required: false
-    - label: P 61 — Vos soirées et week-ends vous appartiennent à nouveau. Votre trés
+    - label: Vos soirées et week-ends vous appartiennent à nouveau. Votre trésorerie est
       name: texte_061
       widget: string
       required: false
-    - label: H2 62 — Ce que disent les dirigeants accompagnés
-      name: texte_062
-      widget: string
-      required: false
-    - label: P 63 — Avis vérifiés Google (Note moyenne 5.0 / 5)
-      name: texte_063
-      widget: string
-      required: false
-    - label: P 64 — « Laurence est une personne sérieuse, réactive et très profession
-      name: texte_064
-      widget: text
-      required: false
-    - label: P 65 — Guillaume K.
-      name: texte_065
-      widget: string
-      required: false
-    - label: P 66 — Avis Google vérifié
-      name: texte_066
-      widget: string
-      required: false
-    - label: P 67 — « J’ai eu l’occasion de découvrir les services de Synergies Humai
-      name: texte_067
-      widget: text
-      required: false
-    - label: P 68 — Alexandra M.
-      name: texte_068
-      widget: string
-      required: false
-    - label: P 69 — Dirigeante d'Entreprise
-      name: texte_069
-      widget: string
-      required: false
-    - label: P 70 — « Professionnalisme très apprécié avec un appui administratif rig
+    - label: '« Professionnalisme très apprécié avec un appui administratif rigoureux et '
       name: texte_070
       widget: text
       required: false
-    - label: P 71 — Amélie L.
+    - label: Amélie L.
       name: texte_071
       widget: string
       required: false
-    - label: P 72 — Professionnelle Indépendante
+    - label: Professionnelle Indépendante
       name: texte_072
       widget: string
       required: false
-    - label: H2 73 — Questions fréquentes de mes clients
+    - label: Questions fréquentes de mes clients
       name: texte_073
       widget: string
       required: false
-    - label: P 74 — Tout ce que vous devez savoir avant de déléguer en toute sérénité
+    - label: 'Tout ce que vous devez savoir avant de déléguer en toute sérénité. Cliquez '
       name: texte_074
       widget: text
       required: false
-    - label: H3 75 — Suis-je engagé sur la durée avec un contrat contraignant ?
+    - label: Suis-je engagé sur la durée avec un contrat contraignant ?
       name: texte_075
       widget: string
       required: false
-    - label: 'H3 76 — Comment intervenez-vous concrètement : sur place ou à distance ?'
+    - label: 'Comment intervenez-vous concrètement : sur place ou à distance ?'
       name: texte_076
       widget: string
       required: false
-    - label: H3 77 — Mon entreprise est-elle trop petite pour l'automatisation et l'IA
+    - label: Mon entreprise est-elle trop petite pour l'automatisation et l'IA ?
       name: texte_077
       widget: string
       required: false
-    - label: H3 78 — Remplacez-vous mon expert-comptable ?
+    - label: Remplacez-vous mon expert-comptable ?
       name: texte_078
       widget: string
       required: false
-    - label: H2 79 — Prêt à libérer votre agenda et reprendre le contrôle de votre ent
+    - label: Prêt à libérer votre agenda et reprendre le contrôle de votre entreprise ?
       name: texte_079
       widget: string
       required: false
-    - label: P 80 — Réservez dès aujourd'hui votre audit découverte de 30 minutes off
+    - label: Faisons le point pendant 30 minutes sur les tâches qui vous prennent du tem
       name: texte_080
       widget: text
       required: false
@@ -483,183 +444,183 @@ collections:
     name: atomat_sections
     format: json
     fields:
-    - label: H1 1 — Automatisation des processus & Intégration IA pour TPE/PME
+    - label: Automatisation des processus & Intégration IA pour TPE/PME
       name: texte_001
       widget: string
       required: false
-    - label: P 2 — Gagnez des dizaines d'heures chaque mois en transformant vos tâch
+    - label: Gagnez des dizaines d'heures chaque mois en transformant vos tâches répétit
       name: texte_002
       widget: text
       required: false
-    - label: H2 3 — 4 flux No-Code & IA prêts à transformer votre quotidien
+    - label: 4 flux No-Code & IA prêts à transformer votre quotidien
       name: texte_003
       widget: string
       required: false
-    - label: 'P 4 — Chaque flux élimine la double saisie, évite les erreurs humaines '
+    - label: Chaque flux élimine la double saisie, évite les erreurs humaines et s'intèg
       name: texte_004
       widget: text
       required: false
-    - label: H3 5 — OCR factures & synchronisation
+    - label: OCR factures & synchronisation
       name: texte_005
       widget: string
       required: false
-    - label: P 6 — Capture automatique de vos PDF fournisseurs dans vos boîtes mail,
+    - label: Capture automatique de vos PDF fournisseurs dans vos boîtes mail, extractio
       name: texte_006
       widget: text
       required: false
-    - label: P 7 — Email reçu avec facture PDF
+    - label: Email reçu avec facture PDF
       name: texte_007
       widget: string
       required: false
-    - label: P 8 — Extraction HT, TTC, TVA, IBAN
+    - label: Extraction HT, TTC, TVA, IBAN
       name: texte_008
       widget: string
       required: false
-    - label: P 9 — Pennylane + Dossier Drive mensuel
+    - label: Vos outils existants via leurs API, selon les intégrations disponibles
       name: texte_009
       widget: string
       required: false
-    - label: H3 10 — Tri e-mails & pré-rédaction par IA
+    - label: Tri e-mails & pré-rédaction par IA
       name: texte_010
       widget: string
       required: false
-    - label: P 11 — Un agent GPT qualifie la priorité des messages entrants, pré-rédi
+    - label: Un agent GPT qualifie la priorité des messages entrants, pré-rédige des bro
       name: texte_011
       widget: text
       required: false
-    - label: P 12 — Sentiment & priorité (URGENT / NORMAL)
+    - label: Ton du message & priorité (URGENT / NORMAL)
       name: texte_012
       widget: string
       required: false
-    - label: P 13 — Pré-rempli avec votre ton de voix
+    - label: Pré-rempli avec votre ton de voix
       name: texte_013
       widget: string
       required: false
-    - label: P 14 — Clic unique pour envoi
+    - label: Clic unique pour envoi
       name: texte_014
       widget: string
       required: false
-    - label: H3 15 — Cycle devis, factures & relances
+    - label: Cycle devis, factures & relances
       name: texte_015
       widget: string
       required: false
-    - label: P 16 — Dès validation du devis, création automatique de l'acompte, notif
+    - label: Dès validation du devis, création automatique de l'acompte, notifications d
       name: texte_016
       widget: text
       required: false
-    - label: P 17 — Déclenche acompte + dossier projet
+    - label: Déclenche acompte + dossier projet
       name: texte_017
       widget: string
       required: false
-    - label: P 18 — Relance J-3, J+3, J+10 cordiale
+    - label: Relance J-3, J+3, J+10 cordiale
       name: texte_018
       widget: string
       required: false
-    - label: P 19 — Rapprochement bancaire instantané
+    - label: Rapprochement bancaire instantané
       name: texte_019
       widget: string
       required: false
-    - label: H3 20 — Onboarding RH & demandes de congés
+    - label: Dossiers clients & suivi des demandes
       name: texte_020
       widget: string
       required: false
-    - label: 'P 21 — Formulaire unique de recueil salarié : génération du contrat, tra'
+    - label: Un formulaire centralise les informations utiles, crée un dossier client et
       name: texte_021
       widget: text
       required: false
-    - label: P 22 — Recueil sécurisé RGPD des pièces
+    - label: Collecte des informations utiles au dossier client
       name: texte_022
       widget: string
       required: false
-    - label: P 23 — Génération PDF + signature Yousign
+    - label: Création du dossier et classement des documents
       name: texte_023
       widget: string
       required: false
-    - label: P 24 — Validation Slack/Mail et mise à jour planning
+    - label: Notifications et suivi des prochaines actions
       name: texte_024
       widget: string
       required: false
-    - label: H2 25 — Les outils leaders que j'interconnecte pour vous
+    - label: Les outils leaders que j'interconnecte pour vous
       name: texte_025
       widget: string
       required: false
-    - label: 'P 26 — Aucun remplacement forcé de vos logiciels habituels : je relie ce'
+    - label: 'Aucun remplacement forcé de vos logiciels habituels : je relie ce que vous '
       name: texte_026
       widget: text
       required: false
-    - label: H2 27 — Combien d'heures perdez-vous en paperasse inutile ?
+    - label: Combien d'heures perdez-vous en paperasse inutile ?
       name: texte_027
       widget: string
       required: false
-    - label: P 28 — Ajustez votre taille d'équipe et vos heures hebdomadaires consacr
+    - label: Ajustez votre taille d'équipe et vos heures hebdomadaires consacrées à l'ad
       name: texte_028
       widget: text
       required: false
-    - label: H3 29 — Votre retour sur investissement
+    - label: Votre retour sur investissement
       name: texte_029
       widget: string
       required: false
-    - label: H2 30 — Tarifs clairs et sur-mesure pour chaque palier
+    - label: Tarifs clairs et sur-mesure pour chaque palier
       name: texte_030
       widget: string
       required: false
-    - label: P 31 — Pas de charges sociales, pas d'engagement à long terme. Vous ne p
+    - label: Pas de charges sociales, pas d'engagement à long terme. Vous ne payez que l
       name: texte_031
       widget: text
       required: false
-    - label: H3 32 — Audit & Cartographie Process & IA
+    - label: Audit & Cartographie Process & IA
       name: texte_032
       widget: string
       required: false
-    - label: P 33 — Identification chirurgicale des goulots d'étranglement et plan d'
+    - label: Identification chirurgicale des goulots d'étranglement et plan d'action imm
       name: texte_033
       widget: string
       required: false
-    - label: BUTTON 34 — Réserver l'audit
+    - label: Réserver l'audit
       name: texte_034
       widget: string
       required: false
-    - label: H3 35 — Pack Automatisation Starter
+    - label: Pack Automatisation Starter
       name: texte_035
       widget: string
       required: false
-    - label: P 36 — Mise en place rapide d'un socle automatisé fiable et immédiatemen
+    - label: Mise en place rapide d'un socle automatisé fiable et immédiatement opératio
       name: texte_036
       widget: string
       required: false
-    - label: BUTTON 37 — Prendre RDV (30 min)
+    - label: Prendre RDV (30 min)
       name: texte_037
       widget: string
       required: false
-    - label: H3 38 — Espace Connecté (Notion / Airtable)
+    - label: Espace Connecté (Notion / Airtable)
       name: texte_038
       widget: string
       required: false
-    - label: P 39 — Création de votre cockpit opérationnel centralisé sur Notion ou A
+    - label: Création de votre cockpit opérationnel centralisé sur Notion ou Airtable.
       name: texte_039
       widget: string
       required: false
-    - label: BUTTON 40 — Déployer mon cockpit
+    - label: Déployer mon cockpit
       name: texte_040
       widget: string
       required: false
-    - label: H3 41 — Accompagnement Horaire / TJM
+    - label: Accompagnement Horaire / TJM
       name: texte_041
       widget: string
       required: false
-    - label: P 42 — Pour des projets évolutifs ou une assistance technique continue s
+    - label: Pour des projets évolutifs ou une assistance technique continue sur-mesure.
       name: texte_042
       widget: string
       required: false
-    - label: BUTTON 43 — Discuter de mes besoins
+    - label: Discuter de mes besoins
       name: texte_043
       widget: string
       required: false
-    - label: H2 44 — Prêt à libérer votre entreprise des tâches répétitives ?
+    - label: Prêt à libérer votre entreprise des tâches répétitives ?
       name: texte_044
       widget: string
       required: false
-    - label: P 45 — Réservez 30 minutes gratuites avec Laurence BEDAULT. J'analyse av
+    - label: Réservez 30 minutes gratuites avec Laurence BEDAULT. J'analyse avec vous vo
       name: texte_045
       widget: text
       required: false
@@ -667,56 +628,50 @@ collections:
       name: image_046
       widget: image
       required: false
-    - label: A 47 — Ou par téléphone au 06.70.51.53.21
+    - label: Ou par téléphone au 06.70.51.53.21
       name: texte_047
       widget: string
       required: false
-    - label: Tarifs — Automatisation — Audit (590 €)
+    - label: 590 €
       name: atomat_tarif_audit
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Automatisation — Pack Starter (590 €)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 790 €
       name: atomat_tarif_starter
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Automatisation — Espace Connecté (790 €)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 990 €
       name: atomat_tarif_connecte
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Automatisation — Tarif horaire (85 €)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 85 €
       name: atomat_tarif_horaire
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Automatisation — Tarif journalier (600 €)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 600 €
       name: atomat_tarif_tjm
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Automatisation — Remise audit (150 € HT)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 50 € HT déduits pour toute commande d’implémentation du Pack Starter
       name: atomat_tarif_remise
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
   - file: content/gestion_sections.json
-    label: Gestion & RH
+    label: Gestion administrative — contenu détaillé
     name: gestion_sections
     format: json
     fields:
-    - label: H1 1 — Votre bras droit de confiance en gestion administrative et RH pou
+    - label: Votre assistante administrative indépendante pour TPE, PME et artisans.
       name: texte_001
       widget: string
       required: false
-    - label: P 2 — Allégez votre charge mentale, sécurisez votre trésorerie et consa
+    - label: 'Devis à préparer, factures à suivre, pièces à classer : je vous aide à reme'
       name: texte_002
       widget: text
       required: false
@@ -724,455 +679,263 @@ collections:
       name: image_003
       widget: image
       required: false
-    - label: P 4 — Laurence BEDAULT
+    - label: Laurence BEDAULT
       name: texte_004
       widget: string
       required: false
-    - label: P 5 — Fondatrice & Gestionnaire opérationnelle
+    - label: Fondatrice & Gestionnaire opérationnelle
       name: texte_005
       widget: string
       required: false
-    - label: H2 6 — 4 Piliers pour structurer votre quotidien
+    - label: Quatre volets pour une gestion administrative plus fluide
       name: texte_006
       widget: string
       required: false
-    - label: P 7 — Chaque intervention est calibrée selon vos exigences métier. Cliq
+    - label: Choisissez les missions que vous souhaitez déléguer. Nous définissons ensem
       name: texte_007
       widget: text
       required: false
-    - label: H3 8 — Secrétariat & Gestion Quotidienne
+    - label: Secrétariat & organisation administrative
       name: texte_008
       widget: string
       required: false
-    - label: P 9 — Mettez un terme à l'accumulation de papiers et aux boîtes mails d
+    - label: Retrouvez les bons documents au bon moment et avancez avec une organisation
       name: texte_009
       widget: text
       required: false
-    - label: 'P 10 — Ce qui est inclus en immersion ou à distance :'
+    - label: 'Concrètement, je peux prendre en charge :'
       name: texte_010
       widget: string
       required: false
-    - label: P 11 — • Rapprochement bancaire mensuel et suivi des notes de frais de d
+    - label: • Le tri et le suivi de vos e-mails et courriers, selon les priorités défin
       name: texte_011
       widget: string
       required: false
-    - label: P 12 — • Centralisation des justificatifs d'achat et relances fournisseu
+    - label: • La numérisation, le classement et la recherche de vos documents administr
       name: texte_012
       widget: text
       required: false
-    - label: P 13 — • Mise en place de protocoles de classement partagés (Google Driv
+    - label: '• La mise à jour de vos dossiers et d’un tableau de suivi des échéances et '
       name: texte_013
       widget: text
       required: false
-    - label: H3 14 — Trésorerie & Facturation BTP
+    - label: Devis, factures & suivi des règlements
       name: texte_014
       widget: string
       required: false
-    - label: 'P 15 — Le nerf de la guerre : faire rentrer vos règlements plus vite tou'
+    - label: Gardez une vue claire sur les devis à envoyer, les factures à établir et le
       name: texte_015
       widget: text
       required: false
-    - label: 'P 16 — Méthode de recouvrement amiable éprouvée :'
+    - label: 'Un suivi adapté à votre fonctionnement :'
       name: texte_016
       widget: string
       required: false
-    - label: 'P 17 — • Calendrier précis d''échéances (J-3 avant terme, J+5, J+15 avec '
+    - label: • Préparation et mise à jour des devis, acomptes et factures à partir de vo
       name: texte_017
       widget: text
       required: false
-    - label: P 18 — • Gestion des situations de travaux au pourcentage d'avancement (
+    - label: • Suivi des échéances et des règlements dans vos outils ; situations de tra
       name: texte_018
       widget: text
       required: false
-    - label: 'P 19 — • Préservation absolue de la réputation artisanale : relance bien'
+    - label: • Relances commerciales selon vos consignes, avec un historique des échange
       name: texte_019
       widget: text
       required: false
-    - label: H3 20 — Gestion RH & Recrutement
+    - label: Pièces comptables & dossiers fournisseurs
       name: texte_020
       widget: string
       required: false
-    - label: P 21 — Dotez votre structure des compétences nécessaires sans vous perdr
+    - label: Préparez des dossiers complets pour votre expert-comptable et vos partenair
       name: texte_021
       widget: text
       required: false
-    - label: 'P 22 — Accompagnement de A à Z :'
+    - label: 'Des pièces classées et des transmissions suivies :'
       name: texte_022
       widget: string
       required: false
-    - label: P 23 — • Présélection sur CV et entretiens de cadrage (motivation, préte
+    - label: • Collecte et classement des factures d’achat, justificatifs et notes de fr
       name: texte_023
       widget: text
       required: false
-    - label: P 24 — • Transmission des variables de paie (heures supplémentaires, pan
+    - label: • Liste des documents manquants, demandes de duplicatas et suivi des retour
       name: texte_024
       widget: text
       required: false
-    - label: P 25 — • Gestion de l'outillage et des dotations EPI lors de l'arrivée d
+    - label: • Préparation et transmission des dossiers à votre cabinet comptable, selon
       name: texte_025
       widget: string
       required: false
-    - label: H3 26 — Projets BTP & Appels d'Offres
+    - label: Dossiers BTP & appels d’offres
       name: texte_026
       widget: string
       required: false
-    - label: 'P 27 — Ne passez plus à côté de chantiers lucratifs par manque de temps '
+    - label: 'Constituez vos dossiers administratifs sans y consacrer vos soirées : pièce'
       name: texte_027
       widget: text
       required: false
-    - label: 'P 28 — Maîtrise technique et réglementaire :'
+    - label: 'Un appui administratif, à partir de vos informations :'
       name: texte_028
       widget: string
       required: false
-    - label: P 29 — • Dépôt sécurisé sur les profils d'acheteurs (Chorus Pro, Maximil
+    - label: • Organisation des documents et préparation des pièces administratives dema
       name: texte_029
       widget: text
       required: false
-    - label: P 30 — • Vérification des attestations de vigilance fiscales et sociales
+    - label: • Suivi des attestations d’assurance et des justificatifs administratifs de
       name: texte_030
       widget: text
       required: false
-    - label: P 31 — • Assemblage du mémoire technique et des fiches produits construc
+    - label: '• Assemblage des pièces fournies et suivi du dossier jusqu’à sa validation '
       name: texte_031
       widget: string
       required: false
-    - label: H2 32 — Deux modes d'intervention, une même exigence
+    - label: Deux modes d'intervention, une même exigence
       name: texte_032
       widget: string
       required: false
-    - label: P 33 — Que vous préfériez une présence physique régulière dans vos locau
+    - label: Que vous préfériez une présence physique régulière dans vos locaux ou une c
       name: texte_033
       widget: text
       required: false
-    - label: H3 34 — Présentiel en Bretagne
+    - label: Présentiel en Bretagne
       name: texte_034
       widget: string
       required: false
-    - label: 'P 35 — Idéal pour les entreprises nécessitant une prise en main directe '
+    - label: Idéal pour les entreprises nécessitant une prise en main directe des classe
       name: texte_035
       widget: text
       required: false
-    - label: H3 36 — Distanciel Sécurisé
+    - label: Distanciel Sécurisé
       name: texte_036
       widget: string
       required: false
-    - label: P 37 — Une organisation ultra-fluide pour les artisans nomades et PME pa
+    - label: Une organisation ultra-fluide pour les artisans nomades et PME partout en F
       name: texte_037
       widget: text
       required: false
-    - label: H2 38 — Des formules adaptées à votre trésorerie
+    - label: Des formules adaptées à votre trésorerie
       name: texte_038
       widget: string
       required: false
-    - label: P 39 — Aucun engagement rigide, aucun frais caché. Vous adaptez le temps
+    - label: Aucun engagement rigide, aucun frais caché. Vous adaptez le temps d'assista
       name: texte_039
       widget: text
       required: false
-    - label: H3 40 — Forfait Mensuel Sérénité
+    - label: Forfait Mensuel Sérénité
       name: texte_040
       widget: string
       required: false
-    - label: P 41 — Pour stabiliser votre gestion et ne plus jamais vous laisser débo
+    - label: Pour stabiliser votre gestion et ne plus jamais vous laisser déborder au fi
       name: texte_041
       widget: string
       required: false
-    - label: BUTTON 42 — Demander un devis Forfait Sérénité
+    - label: Demander un devis Forfait Sérénité
       name: texte_042
       widget: string
       required: false
-    - label: H3 43 — Intervention au Ticket & Urgence
+    - label: Intervention au Ticket & Urgence
       name: texte_043
       widget: string
       required: false
-    - label: P 44 — Pour faire face à une surcharge imprévue, un dossier d'appel d'of
+    - label: Pour faire face à une surcharge imprévue, un dossier d'appel d'offres urgen
       name: texte_044
       widget: text
       required: false
-    - label: BUTTON 45 — Évaluer mon besoin ponctuel
+    - label: Évaluer mon besoin ponctuel
       name: texte_045
       widget: string
       required: false
-    - label: H2 46 — Tout savoir sur mon accompagnement
+    - label: Tout savoir sur mon accompagnement
       name: texte_046
       widget: string
       required: false
-    - label: P 47 — Des réponses claires pour aborder sereinement votre délégation ad
+    - label: Des réponses claires pour aborder sereinement votre délégation administrati
       name: texte_047
       widget: string
       required: false
-    - label: P 48 — Vous ne réglez que les heures réellement consacrées à vos dossier
+    - label: Vous ne réglez que les heures réellement consacrées à vos dossiers. Un rele
       name: texte_048
       widget: text
       required: false
-    - label: P 49 — Absolument pas ! Que ce soit pour une mission ponctuelle d'urgenc
+    - label: Absolument pas ! Que ce soit pour une mission ponctuelle d'urgence ou un fo
       name: texte_049
       widget: text
       required: false
-    - label: P 50 — Tout commence par notre échange de cadrage initial (30 min offert
+    - label: Tout commence par notre échange de cadrage initial (30 min offertes). En pr
       name: texte_050
       widget: text
       required: false
-    - label: P 51 — Oui, absolument. Je collabore directement et en toute transparenc
+    - label: Oui. Je collecte, classe et prépare les factures, justificatifs et autres p
       name: texte_051
       widget: text
       required: false
-    - label: P 52 — Guillaume K.
-      name: texte_052
-      widget: string
-      required: false
-    - label: P 53 — Artisan dirigeant BTP & Rénovation — Ille-et-Vilaine (35)
-      name: texte_053
-      widget: string
-      required: false
-    - label: P 54 — Recommandée pour la gestion administrative, la relance trésorerie
-      name: texte_054
-      widget: string
-      required: false
-    - label: H2 55 — Prêt à déléguer votre paperasse et retrouver vos soirées ?
+    - label: Votre administratif prend trop de place dans vos journées ?
       name: texte_055
       widget: string
       required: false
-    - label: P 56 — Réservez un échange découverte gratuit de 30 minutes. Je ferai le
+    - label: 'Décrivons ensemble vos priorités pendant un échange gratuit de 30 minutes. '
       name: texte_056
       widget: text
       required: false
-    - label: Tarifs — Gestion — Tarif résumé (30 €/h)
+    - label: 25€
       name: gestion_tarif_resume
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Gestion — Forfait mensuel (À partir de 30 €)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: À partir de 25 €
       name: gestion_tarif_forfait
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-    - label: Tarifs — Gestion — Mention tarifaire (30 € / heure)
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: 25 € / heure
       name: gestion_tarif_mention
       widget: string
       required: false
-      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour
-        garder des tarifs cohérents.
-  - file: content/web_sections.json
-    label: Web & Digital
-    name: web_sections
-    format: json
-    fields:
-    - label: Titre principal — métier
-      name: texte_001
-      widget: string
-      required: false
-    - label: Titre principal — projets (partie colorée)
-      name: titre_projets
-      widget: string
-      required: false
-    - label: P 2 — Un accompagnement sur-mesure pour piloter votre communication san
-      name: texte_002
+      hint: Saisir le montant avec € et HT si nécessaire. Mettre à jour les autres emplacements correspondants pour garder des tarifs cohérents.
+    - label: À quoi peut ressembler une mission ?
+      name: admin_exemples_titre
       widget: text
       required: false
-    - label: 'Image 3 — '
-      name: image_003
-      widget: image
-      required: false
-    - label: P 4 — Design épuré • Vitesse 95+ Mobile
-      name: texte_004
-      widget: string
-      required: false
-    - label: H2 5 — Pourquoi fuir les contrats de location web sur 48 mois ?
-      name: texte_005
-      widget: string
-      required: false
-    - label: P 6 — De nombreux dirigeants de TPE se retrouvent engagés dans des cont
-      name: texte_006
+    - label: 'Un besoin ponctuel ou une organisation à maintenir au fil des semaines : vo'
+      name: admin_exemples_intro
       widget: text
       required: false
-    - label: H2 7 — Mes 3 piliers d'intervention pour booster votre visibilité
-      name: texte_007
-      widget: string
-      required: false
-    - label: P 8 — J'interviens à vos côtés comme votre chargée de communication déd
-      name: texte_008
+    - label: Des devis en attente et des factures à relancer
+      name: admin_exemple_1_titre
       widget: text
       required: false
-    - label: H3 9 — Communication Digitale & Réseaux Sociaux
-      name: texte_009
-      widget: string
-      required: false
-    - label: H3 10 — Sites Web & Présence en Ligne
-      name: texte_010
-      widget: string
-      required: false
-    - label: H3 11 — Communication Print & Supports Physiques
-      name: texte_011
-      widget: string
-      required: false
-    - label: H4 12 — Une organisation flexible selon votre rythme
-      name: texte_012
-      widget: string
-      required: false
-    - label: 'P 13 — Quelques heures par mois ou un forfait régulier : j''adapte ma pré'
-      name: texte_013
+    - label: Nous dressons la liste des dossiers en cours. Je prépare les documents à pa
+      name: admin_exemple_1_texte
       widget: text
       required: false
-    - label: H2 14 — Méthodologie en 4 étapes claires
-      name: texte_014
-      widget: string
-      required: false
-    - label: P 15 — Pas de vocabulaire abscons ni d'échanges interminables. Un projet
-      name: texte_015
+    - label: Des pièces éparpillées avant l’envoi au comptable
+      name: admin_exemple_2_titre
       widget: text
       required: false
-    - label: H3 16 — Cadrage & Charte
-      name: texte_016
-      widget: string
-      required: false
-    - label: P 17 — Entretien ciblé pour cerner vos prestations clés, vos cibles, vos
-      name: texte_017
+    - label: Je rassemble et classe les justificatifs, repère les manquants et prépare u
+      name: admin_exemple_2_texte
       widget: text
       required: false
-    - label: P 18 — Questionnaire ciblé simple & échange téléphonique
-      name: texte_018
-      widget: string
-      required: false
-    - label: P 19 — Définition de l'arborescence du site (pages & menus)
-      name: texte_019
-      widget: string
-      required: false
-    - label: P 20 — Récupération de votre logo, photos et codes couleur
-      name: texte_020
-      widget: string
-      required: false
-    - label: H3 21 — Rédaction assistée IA
-      name: texte_021
-      widget: string
-      required: false
-    - label: P 22 — Vous manquez de temps pour rédiger ? Je combine l'IA pour générer
-      name: texte_022
+    - label: Un dossier administratif qui approche de son échéance
+      name: admin_exemple_3_titre
       widget: text
       required: false
-    - label: P 23 — Optimisation des mots-clés locaux de votre zone
-      name: texte_023
-      widget: string
-      required: false
-    - label: P 24 — Rédaction accrocheuse adaptée à vos clients idéaux
-      name: texte_024
-      widget: string
-      required: false
-    - label: P 25 — Relecture conjointe et ajustements selon votre ton
-      name: texte_025
-      widget: string
-      required: false
-    - label: H3 26 — Conception responsive
-      name: texte_026
-      widget: string
-      required: false
-    - label: P 27 — Intégration soignée de votre site avec ergonomie mobile prioritai
-      name: texte_027
+    - label: Je prépare une liste des pièces demandées, centralise les documents fournis
+      name: admin_exemple_3_texte
       widget: text
       required: false
-    - label: P 28 — Maquette interactive sur serveur test privé
-      name: texte_028
-      widget: string
-      required: false
-    - label: P 29 — Validation visuelle sur mobile, tablette et PC
-      name: texte_029
-      widget: string
-      required: false
-    - label: P 30 — Boutons d'appel direct 'Click-to-call' et formulaires
-      name: texte_030
-      widget: string
-      required: false
-    - label: H3 31 — Mise en ligne & Formation
-      name: texte_031
-      widget: string
-      required: false
-    - label: 'P 32 — Raccordement DNS, indexation Google Search Console, sécurisation '
-      name: texte_032
+    - label: Et si certaines tâches se faisaient automatiquement ?
+      name: admin_automatisation_titre
       widget: text
       required: false
-    - label: P 33 — Mise en ligne sous votre propre nom de domaine
-      name: texte_033
-      widget: string
-      required: false
-    - label: P 34 — Enregistrement d'un tuto vidéo 100% dédié à votre site
-      name: texte_034
-      widget: string
-      required: false
-    - label: P 35 — Fiche sécurisée récapitulative avec tous vos accès
-      name: texte_035
-      widget: string
-      required: false
-    - label: H2 36 — Pack Vitrine PME Sérénité
-      name: texte_036
-      widget: string
-      required: false
-    - label: 'P 37 — Conçu spécifiquement pour les artisans du bâtiment, prestataires '
-      name: texte_037
+    - label: 'Une fois votre administratif organisé, je peux vous proposer d’automatiser '
+      name: admin_automatisation_texte
       widget: text
       required: false
-    - label: H3 38 — Pack Sérénité Clé en Main
-      name: texte_038
-      widget: string
-      required: false
-    - label: P 39 — Investissez une fois pour toutes dans votre vitrine, sans abonnem
-      name: texte_039
-      widget: string
-      required: false
-    - label: H2 40 — Questions fréquentes sur le Pack Web
-      name: texte_040
-      widget: string
-      required: false
-    - label: P 41 — Tout ce qu'il faut savoir avant de lancer votre projet en toute s
-      name: texte_041
-      widget: string
-      required: false
-    - label: H2 42 — Ce que disent les dirigeants accompagnés
-      name: texte_042
-      widget: string
-      required: false
-    - label: P 43 — « J’ai particulièrement apprécié le professionnalisme, la réactiv
-      name: texte_043
-      widget: text
-      required: false
-    - label: P 44 — « Laurence est une personne sérieuse, réactive et très profession
-      name: texte_044
-      widget: text
-      required: false
-    - label: P 45 — « Merci pour votre professionnalisme et votre réactivité. Avoir u
-      name: texte_045
-      widget: text
-      required: false
-    - label: H2 46 — Envie de structurer votre communication avec une experte dédiée ?
-      name: texte_046
-      widget: string
-      required: false
-    - label: P 47 — Échangeons pendant 30 minutes de vive voix. Je fais le point avec
-      name: texte_047
-      widget: text
-      required: false
-    - label: Tarifs — Agence classique (comparatif)
-      name: tarif_comparatif_agence
-      widget: string
-      required: false
-    - label: Tarifs — Synergies Humaines (comparatif)
-      name: tarif_comparatif_synergies
-      widget: string
-      required: false
-    - label: Tarifs — Modalités de règlement
-      name: tarif_modalites
-      widget: string
-      required: false
-    - label: Tarifs — Prix Pack Sérénité
-      name: tarif_pack
-      widget: string
-      required: false
-    - label: Tarifs — Précision sous le prix
-      name: tarif_pack_precision
-      widget: string
-      required: false
-    - label: Tarifs — Texte de la fenêtre de rendez-vous
-      name: tarif_rdv
+    - label: Découvrir l’automatisation & IA
+      name: admin_automatisation_lien
       widget: text
       required: false
   - file: content/apropos_sections.json
@@ -1180,27 +943,27 @@ collections:
     name: apropos_sections
     format: json
     fields:
-    - label: P 1 — Depuis plus de 20 ans, j'accompagne sur le terrain les dirigeants
+    - label: Depuis plus de 20 ans, j'accompagne sur le terrain les dirigeants de TPE/PM
       name: texte_001
       widget: text
       required: false
-    - label: H3 2 — +20 ans de terrain
+    - label: +20 ans de terrain
       name: texte_002
       widget: string
       required: false
-    - label: P 3 — Une expérience aguerrie des rouages administratifs, des pics de c
+    - label: Une expérience de terrain au service de l’organisation, du suivi des dossie
       name: texte_003
       widget: text
       required: false
-    - label: H3 4 — Sans engagement RH
+    - label: Un accompagnement indépendant
       name: texte_004
       widget: string
       required: false
-    - label: 'P 5 — Zéro charges sociales cachées ni lourdeurs d''embauche : vous ne p'
+    - label: 'Zéro charges sociales cachées ni lourdeurs d''embauche : vous ne payez que l'
       name: texte_005
       widget: text
       required: false
-    - label: 'P 6 — Double ancrage : Proximité Bretonne & Déploiement France'
+    - label: 'Double ancrage : Proximité Bretonne & Déploiement France'
       name: texte_006
       widget: string
       required: false
@@ -1208,35 +971,35 @@ collections:
       name: image_007
       widget: image
       required: false
-    - label: H2 8 — Laurence BEDAULT
+    - label: Laurence BEDAULT
       name: texte_008
       widget: string
       required: false
-    - label: P 9 — Fondatrice & Bras Droit Opérationnel
+    - label: Fondatrice & Bras Droit Opérationnel
       name: texte_009
       widget: string
       required: false
-    - label: H2 10 — Choisissez le canal qui vous convient le mieux
+    - label: Choisissez le canal qui vous convient le mieux
       name: texte_010
       widget: string
       required: false
-    - label: P 11 — Planifiez immédiatement votre consultation stratégique de 30 minu
+    - label: Planifiez immédiatement votre consultation stratégique de 30 minutes ou for
       name: texte_011
       widget: text
       required: false
-    - label: H3 12 — Diagnostic Flash 30 minutes
+    - label: Diagnostic Flash 30 minutes
       name: texte_012
       widget: string
       required: false
-    - label: P 13 — Échange téléphonique ou visio convivial avec Laurence pour audite
+    - label: Échange téléphonique ou visio convivial avec Laurence pour auditer vos frei
       name: texte_013
       widget: text
       required: false
-    - label: P 14 — Choisissez votre créneau directement dans mon agenda Calendly.
+    - label: Choisissez votre créneau directement dans mon agenda Calendly.
       name: texte_014
       widget: string
       required: false
-    - label: P 15 — Les disponibilités sont actualisées sur Calendly. Votre rendez-vo
+    - label: Les disponibilités sont actualisées sur Calendly. Votre rendez-vous n’est c
       name: texte_015
       widget: text
       required: false
@@ -1244,55 +1007,55 @@ collections:
       name: image_016
       widget: image
       required: false
-    - label: H3 17 — Décrivez votre projet & vos besoins
+    - label: Décrivez votre projet & vos besoins
       name: texte_017
       widget: string
       required: false
-    - label: P 18 — Remplissez ce formulaire pour recevoir une estimation personnalis
+    - label: Remplissez ce formulaire pour recevoir une estimation personnalisée sous 24
       name: texte_018
       widget: string
       required: false
-    - label: H2 19 — Intervention sur site ou à distance, selon votre organisation
+    - label: Intervention sur site ou à distance, selon votre organisation
       name: texte_019
       widget: string
       required: false
-    - label: 'P 20 — Pour les entreprises locales, j’interviens régulièrement au cœur '
+    - label: Pour les entreprises locales, j’interviens régulièrement au cœur de vos ate
       name: texte_020
       widget: text
       required: false
-    - label: P 21 — Bassin Rennais, La Chapelle-Chaussée, Dinan, Saint-Malo, Saint-Br
+    - label: Bassin Rennais, La Chapelle-Chaussée, Dinan, Saint-Malo, Saint-Brieuc et co
       name: texte_021
       widget: text
       required: false
-    - label: 'P 22 — Nantes, Paris, Lyon, Bordeaux, Toulouse, Lille et toute localité '
+    - label: Nantes, Paris, Lyon, Bordeaux, Toulouse, Lille et toute localité nécessitan
       name: texte_022
       widget: text
       required: false
-    - label: P 23 — Point central d'ancrage en Ille-et-Vilaine pour les missions régu
+    - label: 'Point central d''ancrage en Ille-et-Vilaine pour les missions régulières ou '
       name: texte_023
       widget: string
       required: false
-    - label: H2 24 — Questions fréquentes sur mes modalités d'intervention
+    - label: Questions fréquentes sur mes modalités d'intervention
       name: texte_024
       widget: string
       required: false
-    - label: P 25 — Comprendre le fonctionnement d'une assistante indépendante extern
+    - label: Comprendre le fonctionnement d'une assistante indépendante externalisée.
       name: texte_025
       widget: string
       required: false
-    - label: H2 26 — Retrouvez vos soirées et la sérénité de votre entreprise
+    - label: Retrouvez vos soirées et la sérénité de votre entreprise
       name: texte_026
       widget: string
       required: false
-    - label: 'P 27 — Prenez rendez-vous directement avec moi ou appelez-moi au numéro '
+    - label: Prenez rendez-vous directement avec moi ou appelez-moi au numéro d'assistan
       name: texte_027
       widget: string
       required: false
-    - label: A 28 — Prendre RDV (30 min offertes)
+    - label: Prendre RDV (30 min offertes)
       name: texte_028
       widget: string
       required: false
-    - label: A 29 — 06.70.51.53.21
+    - label: 06.70.51.53.21
       name: texte_029
       widget: string
       required: false
